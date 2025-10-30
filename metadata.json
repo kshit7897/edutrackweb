@@ -1,0 +1,5 @@
+{
+  "name": "EduTrack: Student Dashboard",
+  "description": "A modern, responsive Student Dashboard web app to display a student’s academic details like attendance, assignments, grades, and notifications. Built with React, Tailwind CSS, and Chart.js.",
+  "requestFramePermissions": []
+}
